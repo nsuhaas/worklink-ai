@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Bash(npm run *)",
+      "Bash(open *)",
+      "Bash(curl *)",
+      "Bash(xattr *)",
+      "Bash(\"/Applications/Enterprise AI Copilot.app/Contents/Resources/copilot_server\")",
+      "Bash(kill %1)",
+      "Bash(DYLD_PRINT_LIBRARIES=1 \"/Applications/Enterprise AI Copilot.app/Contents/Resources/copilot_server\")",
+      "Bash(pyinstaller copilot.spec --clean --noconfirm)",
+      "Bash(gh auth *)"
+    ]
+  }
+}
